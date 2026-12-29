@@ -45,15 +45,10 @@
 ---
 
 <p align="center">
-  <a href="https://github.com/mikey94">
-  <img height="170em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=mikey94&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="170em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mikey94&layout=compact&langs_count=10&theme=algolia&count_private=true"/>
-</a>
-
-<a href="https://github.com/mikey94">
-   <img  height="145em" src="http://github-readme-streak-stats.herokuapp.com/?user=mikey94&theme=algolia&date_format=M%20j%5B%2C%20Y%5D&ring=ff3068&fire=ff3068&sideNums=ff3068&count_private=true" />
-</a>
-
+  <a href="https://github.com/mikey94"><img width="59%" alt="GitHub stats: commits and pull requests" src="https://github-readme-stats-eight-theta.vercel.app/api?username=mikey94&show_icons=true&theme=algolia&include_all_commits=true&count_private=true&hide=stars,issues,contribs&hide_border=true" /></a>
+  <a href="https://github.com/mikey94"><img width="38%" alt="Most used programming languages" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mikey94&layout=compact&langs_count=10&theme=algolia&count_private=true&hide=jupyter%20notebook,html,css,scss,less&hide_border=true" /></a>
+  <br>
+  <a href="https://github.com/mikey94"><img width="97.5%" alt="Total contributions, current streak and longest streak" src="https://streak-stats.demolab.com/?user=mikey94&theme=algolia&date_format=M%20j%5B%2C%20Y%5D&ring=ff3068&fire=ff3068&sideNums=ff3068&hide_border=true&card_width=850" /></a>
+  <br>
+  <a href="https://github.com/mikey94"><img width="97.5%" alt="Contributions per day over the last 31 days" src="https://github-readme-activity-graph.vercel.app/graph?username=mikey94&bg_color=050f2c&color=ffffff&title_color=00aeff&line=00aeff&point=ff3068&area=true&area_color=00aeff&hide_border=true&radius=4.5&custom_title=Contributions%20in%20the%20last%2031%20days&height=320" /></a>
 </p><br>
-
-
